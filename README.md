@@ -1,5 +1,5 @@
 ---
-title: Eye Disease Detection using Deep Learning
+title: Eye Disease Detection Using Deep Learning
 emoji: 👁️
 colorFrom: blue
 colorTo: green
@@ -11,85 +11,83 @@ license: mit
 short_description: Detect cataract, glaucoma, diabetic retinopathy, and normal retinal images using a CNN model.
 ---
 
-# 👁️ Eye Disease Detection using Deep Learning
+# 👁️ Eye Disease Detection Using Deep Learning (CNN)
 
-Welcome to the **Eye Disease Detection** application! This project uses a **Convolutional Neural Network (CNN)** built with **TensorFlow/Keras** to classify retinal fundus images into one of four categories:
+## Project Overview
+Eye Disease Detection is an AI-based project that uses a Convolutional Neural Network (CNN) to analyse retinal fundus images and predict four categories.
 
-- 🟡 Cataract
-- 🔴 Diabetic Retinopathy
-- 🟢 Glaucoma
-- 🔵 Normal
+The application is developed using Python, TensorFlow, Keras, and Gradio. Users can upload retinal images and receive predictions with confidence scores.
 
-Simply upload a retinal fundus image, and the model will predict the most likely class along with confidence scores.
+## Prediction Categories
+1. Cataract
+2. Diabetic Retinopathy
+3. Glaucoma
+4. Normal
 
----
+## Technologies Used
+- Python
+- Artificial Intelligence
+- Deep Learning
+- Convolutional Neural Network (CNN)
+- TensorFlow and Keras
+- NumPy
+- Pillow (PIL)
+- Gradio
 
-## 🚀 How to Use
+## Model Information
 
-1. Upload a **retinal fundus image**.
-2. Click **Predict**.
-3. View:
-   - Predicted disease
-   - Confidence score
-   - Probability distribution
-   - Disease description
-   - Inference time
+| Parameter | Details |
+|---|---|
+| Architecture | CNN |
+| Framework | TensorFlow / Keras |
+| Input Size | 224 × 224 |
+| Input Format | RGB |
+| Preprocessing | Resizing and Normalization |
+| Output Classes | 4 |
+| Interface | Gradio |
 
----
+## How It Works
+1. Upload a retinal fundus image.
+2. Convert the image into RGB format.
+3. Resize it to 224 × 224 pixels.
+4. Normalize pixel values between 0 and 1.
+5. Process the image using the CNN model.
+6. Display the predicted category and confidence scores.
 
-## 📷 Supported Images
+## Key Features
+- CNN-based eye disease prediction.
+- Four-category image classification.
+- Automatic image preprocessing.
+- Confidence score generation.
+- Class-wise probability distribution.
+- Disease description.
+- Inference time calculation.
+- User-friendly Gradio interface.
 
-This model was trained **only on retinal fundus photographs**.
+## Supported Images
+The model is designed for retinal fundus photographs.
 
-For the most reliable predictions, upload images that are:
+**Recommended:** Clear, focused, colour retinal fundus images.
 
-- ✅ Color retinal fundus photographs
-- ✅ Clear and well focused
-- ✅ Centered on the retina
+**Not supported:** OCT scans, external eye photographs, medical reports, and blurry images.
 
-Please avoid:
+## Installation and Setup
 
-- ❌ External eye photographs
-- ❌ OCT scans
-- ❌ Medical reports
-- ❌ Blurry or low-quality images
+```bash
+git clone https://github.com/Bhushan07-coder/Eye-Disease-Prediction.git
+cd Eye-Disease-Prediction
+pip install -r requirements.txt
+python app.py
+```
 
-Using unsupported image types may lead to unreliable predictions.
+Open the local Gradio URL displayed in the terminal.
 
----
+## Disclaimer
+This project is developed for educational and research purposes only. It is not a certified medical device and should not replace professional medical diagnosis or treatment. Always consult a qualified ophthalmologist.
 
-## 🧠 Model Information
-
-**Framework:** TensorFlow / Keras
-
-**Input Size:** 224 × 224 pixels
-
-**Preprocessing:**
-- Convert image to RGB
-- Resize to 224 × 224
-- Normalize pixel values to the range **[0,1]**
-
-**Output Classes:**
-
-| Class | Description |
-|-------|-------------|
-| Cataract | Clouding of the eye's natural lens |
-| Diabetic Retinopathy | Damage to retinal blood vessels caused by diabetes |
-| Glaucoma | Damage to the optic nerve, often associated with increased eye pressure |
-| Normal | Healthy retinal fundus image |
-
----
-
-## ⚠️ Disclaimer
-
-This application is intended **for educational and research purposes only**.
-
-It is **not** a medical device and should **not** be used as a substitute for professional medical diagnosis or treatment. Always consult a qualified ophthalmologist for medical advice.
-
----
-
-## 👨‍💻 Developed by
-
+## Developer
 **Mohit Kataria**
 
-Built with ❤️ using TensorFlow, Keras, and Gradio.
+Developed using Python, TensorFlow, Keras, and Gradio.
+
+⭐ If you find this project useful, consider giving the repository a star!
